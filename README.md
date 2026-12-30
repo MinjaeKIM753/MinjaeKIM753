@@ -1,36 +1,34 @@
-![Minjae Kim, AI engineer and data scientist. AI security: shell-guard-bench, shell-intent, leakcut. Jev model routing: jev-llmcall, jev-private. Agents and computer use: ExpellusAI, uia-compact, loopguard, ClaudeComputerUseBeta-Win64. Data and privacy: kor-pseudo, crawl-consent, TemporalEquityMarket, FinancialAnalyzer.](map.png)
-
-I build agent tools and measure how they fail. More at [mjkim.dev](https://mjkim.dev).
+**Minjae Kim**, AI engineer and data scientist. I build agent tools and measure how they fail. [mjkim.dev](https://mjkim.dev)
 
 ### AI security
 
-| Repository | What it does |
-|---|---|
-| [shell-guard-bench](https://github.com/MinjaeKIM753/shell-guard-bench) | 636 risky commands and 3,749 normal ones from real agents, run against shell guards and three coding agents' own rules |
-| [shell-intent](https://github.com/MinjaeKIM753/shell-intent) | A Claude Code hook that judges a shell command by what it touches |
-| [leakcut](https://github.com/MinjaeKIM753/leakcut) | Finds secrets in a demo video and pastes harmless look-alikes over them |
+<p>
+  <a href="https://github.com/MinjaeKIM753/shell-guard-bench"><img src="cards/shell-guard-bench.png" width="49%" alt="shell-guard-bench: 636 attacks and 3,749 normal agent commands run against shell guards. With the same deny list, hidden attacks still ran 50% of the time in Claude Code, 90% in Codex CLI (OS sandbox off) and 45% in Gemini CLI."></a>
+  <a href="https://github.com/MinjaeKIM753/shell-intent"><img src="cards/shell-intent.png" width="49%" alt="shell-intent: a Claude Code hook that blocks a shell command by what it does, not how it is written. Three spellings of the same delete all get denied."></a>
+  <a href="https://github.com/MinjaeKIM753/leakcut"><img src="cards/leakcut.png" width="49%" alt="leakcut: finds API keys, emails, card numbers and GPS tags in a demo video and covers them with harmless fakes."></a>
+</p>
 
 ### Jev model routing
 
-| Repository | What it does |
-|---|---|
-| [jev-llmcall](https://github.com/MinjaeKIM753/jev-llmcall) | Picks one model from your allowlist by task and price |
-| [jev-private](https://github.com/MinjaeKIM753/jev-private) | Keeps sensitive requests on a local model, sends the rest to the cloud |
+<p>
+  <a href="https://github.com/MinjaeKIM753/jev-llmcall"><img src="cards/jev-llmcall.png" width="49%" alt="jev-llmcall: picks one model from your own list, by task and price, in about 0.2 seconds."></a>
+  <a href="https://github.com/MinjaeKIM753/jev-private"><img src="cards/jev-private.png" width="49%" alt="jev-private: decides before any LLM call whether a prompt goes to the cloud as is, goes with personal data masked, or stays on your own model."></a>
+</p>
 
 ### Agents and computer use
 
-| Repository | What it does |
-|---|---|
-| [ExpellusAI](https://github.com/MinjaeKIM753/ExpellusAI) | Desktop automation for Windows that works from what is on screen |
-| [uia-compact](https://github.com/MinjaeKIM753/uia-compact) | Turns a Windows window into a short numbered list. Calculator: 2,764 tokens to 338 |
-| [loopguard](https://github.com/MinjaeKIM753/loopguard) | Stops an agent that is stuck repeating itself |
-| [ClaudeComputerUseBeta-Win64](https://github.com/MinjaeKIM753/ClaudeComputerUseBeta-Win64) | Claude 3.5 Sonnet computer use on Windows, from the 2024 beta |
+<p>
+  <a href="https://github.com/MinjaeKIM753/ExpellusAI"><img src="cards/ExpellusAI.png" width="49%" alt="ExpellusAI: tell your Windows PC what to do and it reads the screen, finds the control and acts. Closed beta."></a>
+  <a href="https://github.com/MinjaeKIM753/uia-compact"><img src="cards/uia-compact.png" width="49%" alt="uia-compact: turns a Windows window into a short numbered list an AI agent can click. Calculator goes from 2,764 tokens to 338."></a>
+  <a href="https://github.com/MinjaeKIM753/loopguard"><img src="cards/loopguard.png" width="49%" alt="loopguard: stops an AI agent that keeps repeating the same tool calls. One stuck agent stopped at call 6 of 18."></a>
+  <a href="https://github.com/MinjaeKIM753/ClaudeComputerUseBeta-Win64"><img src="cards/ClaudeComputerUseBeta-Win64.png" width="49%" alt="ClaudeComputerUseBeta-Win64: Claude 3.5 Sonnet using a Windows PC through screenshots, mouse and keyboard, from the 2024 beta."></a>
+</p>
 
 ### Data and privacy
 
-| Repository | What it does |
-|---|---|
-| [kor-pseudo](https://github.com/MinjaeKIM753/kor-pseudo) | Masks Korean personal data before an LLM call and puts it back in the answer |
-| [crawl-consent](https://github.com/MinjaeKIM753/crawl-consent) | Reads robots.txt, ai.txt and TDM signals and says whether a crawler may fetch |
-| [TemporalEquityMarket](https://github.com/MinjaeKIM753/TemporalEquityMarket) | Time series analysis of the Hong Kong and Korean equity markets |
-| [FinancialAnalyzer](https://github.com/MinjaeKIM753/FinancialAnalyzer) | Technical indicators and charts for stock data |
+<p>
+  <a href="https://github.com/MinjaeKIM753/kor-pseudo"><img src="cards/kor-pseudo.png" width="49%" alt="kor-pseudo: replaces Korean personal data with tags before an LLM call and puts it back in the answer."></a>
+  <a href="https://github.com/MinjaeKIM753/crawl-consent"><img src="cards/crawl-consent.png" width="49%" alt="crawl-consent: reads robots.txt, Content-Signal, ai.txt, TDMRep and noai tags and says whether an AI crawler may use a page for training, search or RAG."></a>
+  <a href="https://github.com/MinjaeKIM753/TemporalEquityMarket"><img src="cards/TemporalEquityMarket.png" width="49%" alt="TemporalEquityMarket: time series study of the Hang Seng and KOSPI, 1990 to 2024, covering statistics, trading signals, macro events and policy uncertainty."></a>
+  <a href="https://github.com/MinjaeKIM753/FinancialAnalyzer"><img src="cards/FinancialAnalyzer.png" width="49%" alt="FinancialAnalyzer: one Python class for stock indicators and charts, including RSI, MACD, Ichimoku and Bollinger Bands."></a>
+</p>
