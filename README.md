@@ -21,6 +21,7 @@
 <p>
   <a href="https://github.com/MinjaeKIM753/ExpellusAI"><img src="cards/ExpellusAI.png" width="49%" alt="ExpellusAI: tell your Windows PC what to do and it reads the screen, finds the control and acts. Closed beta."></a>
   <a href="https://github.com/MinjaeKIM753/findpress"><img src="cards/findpress.png" width="49%" alt="findpress: your AI says which button to click, and findpress draws a frame around it on your real screen, in any Windows app. The AI points, you click."></a>
+  <a href="https://github.com/MinjaeKIM753/langdial"><img src="cards/langdial.png" width="49%" alt="langdial: which language features help an AI write correct code? Types, effects, contracts and detailed errors tested one at a time with six models. None clearly raised the share of solved tasks, and types cut gpt-6-luna from 50% to 18%."></a>
   <a href="https://github.com/MinjaeKIM753/uia-compact"><img src="cards/uia-compact.png" width="49%" alt="uia-compact: turns a Windows window into a short numbered list an AI agent can click. Calculator goes from 2,764 tokens to 338."></a>
   <a href="https://github.com/MinjaeKIM753/loopguard"><img src="cards/loopguard.png" width="49%" alt="loopguard: stops an AI agent that keeps repeating the same tool calls. One stuck agent stopped at call 6 of 18."></a>
   <a href="https://github.com/MinjaeKIM753/ClaudeComputerUseBeta-Win64"><img src="cards/ClaudeComputerUseBeta-Win64.png" width="49%" alt="ClaudeComputerUseBeta-Win64: Claude 3.5 Sonnet using a Windows PC through screenshots, mouse and keyboard, from the 2024 beta."></a>
