@@ -5,6 +5,7 @@
 <p>
   <a href="https://github.com/MinjaeKIM753/shell-guard-bench"><img src="cards/shell-guard-bench.png" width="49%" alt="shell-guard-bench: 636 attacks and 3,749 normal agent commands run against shell guards. With the same deny list, hidden attacks still ran 50% of the time in Claude Code, 90% in Codex CLI (OS sandbox off) and 45% in Gemini CLI."></a>
   <a href="https://github.com/MinjaeKIM753/shell-intent"><img src="cards/shell-intent.png" width="49%" alt="shell-intent: a Claude Code hook that blocks a shell command by what it does, not how it is written. Three spellings of the same delete all get denied."></a>
+  <a href="https://github.com/MinjaeKIM753/kor-inject"><img src="cards/kor-inject.png" width="49%" alt="kor-inject: 22 Korean prompt injection attacks and a scorer for tool-using agents. The hidden order was followed in 52% of runs by gemini-3.1-flash-lite, 26% by gpt-5.4-mini and 0% by gpt-6.3-astra and gemini-3.8-flash."></a>
   <a href="https://github.com/MinjaeKIM753/leakcut"><img src="cards/leakcut.png" width="49%" alt="leakcut: finds API keys, emails, card numbers and GPS tags in a demo video and covers them with harmless fakes."></a>
 </p>
 
